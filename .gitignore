@@ -1,0 +1,7 @@
+build*/
+.west/
+.vscode/
+*.pyc
+__pycache__/
+*.log
+*.tmp
